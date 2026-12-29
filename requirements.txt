@@ -1,5 +1,11 @@
 pandas
 numpy
 matplotlib
+seaborn
 prophet
+lightgbm
+holidays
 scikit-learn
+statsmodels
+pyarrow
+jupyter
